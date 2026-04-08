@@ -12,6 +12,6 @@ AttendTest introduces a web-based smart attendance and test system. Artificial I
 
 ## Technology
 1. FastAPI for the backend API router and handler
-2. SQLite for the database
+2. SQLite for the database using aiosqlite driver
 3. NiceGUI for the web interface
 4. RAG for text extractions and generating questions from lecturer files
